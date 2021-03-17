@@ -2,6 +2,12 @@ This page describes the application's behavior and provides instructions on how 
 
 [Here](https://www.youtube.com/watch?v=RBP78xZ-K3U) is a short video demoing much of the functionality described in this page.
 
+## Table of Contents
+* [Components](https://github.com/hrinn/gridflow/wiki/Behavior-Description-&-Usage#components)
+* [Building Grids](https://github.com/hrinn/gridflow/wiki/Behavior-Description-&-Usage#building-grids)
+* [Simulating Energy Flow](https://github.com/hrinn/gridflow/wiki/Behavior-Description-&-Usage#simulating-energy-flow)
+* [Accounts](https://github.com/hrinn/gridflow/wiki/Behavior-Description-&-Usage#accounts)
+
 ## Components
 Components are the building blocks of power grids. There are 3 different types of components: devices, sources, and wires. Currently 9 components are implemented:
 
