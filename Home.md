@@ -7,4 +7,4 @@ This project was created by 4 Cal Poly students as a Capstone project. The proje
 ## Navigate
 * [Behavior Description & Usage](https://github.com/hrinn/gridflow/wiki/Behavior-Description-&-Usage)
 * [Software Design Doc](https://docs.google.com/document/d/1wG8rf5YUP0fhkgEKXP-OXNNYFUL-oh-LiQT3P_wvI_A/edit?usp=sharing)
-* [Todo]()
+* [Todo](https://github.com/hrinn/gridflow/wiki/Todo)
