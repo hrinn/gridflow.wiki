@@ -32,7 +32,7 @@ Default states are important for toggleable devices. In the real grid that is be
 Sources provide power to the grid. Sources can be toggled either on (providing energy) or off (not providing energy). The only difference between the two current sources: power sources and turbines, is that power sources only have 1 terminal while turbines have 2.
 
 ## Building Grids
-Grids can be built by placing components from the build menu onto the canvas. A ghost shows where the component will be placed. Components can be placed at unit positions, displayed as a faint background grid (graph paper style). Further components can be connected to any wire, or placed separately from the rest of the grid. Components can also be rotated **[R]**, named, or have their default state changed **[E]** through the properties menu.
+Grids can be built by placing components from the build menu onto the canvas. A ghost shows where the component will be placed. Components can be placed at unit positions, displayed as a faint background grid (graph paper style). Further components can be connected to any wire or placed separately from the rest of the grid. Components can also be rotated **[R]**, named, or have their default state changed **[E]** through the properties menu.
 
 ![Ghost component hovering over the grid.](https://drive.google.com/uc?id=1RzL74LqnoSX1yr4LsYft6GSCrwYhBrUz)
 
@@ -50,10 +50,10 @@ The interact tool allows you to change the state of components. A left-click wit
 Grids can be saved to and loaded from a JSON file. These functions are accessible through the File menu.
 
 ### Associations
-Associations can also be placed over components to visually organize the grid. Associations are displayed rectangles that surround components, and they also have a name. While in the Association Tool, the name and box can be repositioned by clicking and dragging. The association name can be changed in the properties window.
+Associations can also be placed over components to visually organize the grid. Associations have a name and are displayed as rectangles that surround components. While in the Association Tool, the name and border rectangle can be repositioned by clicking and dragging. The association name can be changed in the properties window.
 
 ### Placing Wires
-Placing a wire across another wire creates a bridge by default. A bridge means that the two wires are not connected, and displays a small gap where the wires cross. To connect crossing wires instead of bridging them, hold **[CTRL]** while placing the wire.
+Placing a wire across other wires creates a bridge by default. A bridge means that the two wires are not connected, and a small gap is displayed where the wires cross to indicate this. To connect crossing wires instead of bridging them, hold **[CTRL]** while placing the wire.
 
 ### Tandem Devices
 Devices can be put in tandem with other devices of the same type. While in tandem, only one of the devices can be in the closed state at the same time. When one device is closed, the other device is put in the locked state. To put two devices in tandem, select two devices of the same type, and then press the Link button in the properties window. Selecting either device in tandem and pressing Clear will unlink the two devices.
