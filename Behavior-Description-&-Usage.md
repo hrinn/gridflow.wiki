@@ -57,3 +57,5 @@ Energy is calculated by treating the grid as a graph of components. In this grap
 ![An energized grid.](https://drive.google.com/uc?id=14IZpke3HC82Go-bPkPMTbGodKfhM7kjU)
 
 In this image, the normally closed switches prevented the middle breaker from being energized, but energy was routed through the normally open right switch to continue providing power to the rest of the grid.
+
+## Accounts
