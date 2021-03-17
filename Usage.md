@@ -55,4 +55,5 @@ Energy is simulated instantaneously and automatically as changes are made. Energ
 Energy is calculated by treating the grid as a graph of components. In this graph, components are vertices are connections are edges. To calculate the energy state of the grid, a depth first search is performed. This depth first search begins from the grid's sources, and continues until every branch is explored. The depth first search ends when it encounters open devices, leaving the components on the other side of the device de-energized.
 
 ![An energized grid.](https://drive.google.com/uc?id=14IZpke3HC82Go-bPkPMTbGodKfhM7kjU)
+
 In this image, the normally closed switches prevented the middle breaker from being energized, but energy was routed through the normally open right switch to continue providing power to the rest of the grid.
