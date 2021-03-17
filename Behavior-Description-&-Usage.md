@@ -1,5 +1,7 @@
 This page describes the application's behavior and provides instructions on how to use the app.
 
+[Here](https://www.youtube.com/watch?v=RBP78xZ-K3U) is a short video demoing much of the functionality described in this page.
+
 ## Components
 Components are the building blocks of power grids. There are 3 different types of components: devices, sources, and wires. Currently 9 components are implemented:
 
@@ -59,3 +61,16 @@ Energy is calculated by treating the grid as a graph of components. In this grap
 In this image, the normally closed switches prevented the middle breaker from being energized, but energy was routed through the normally open right switch to continue providing power to the rest of the grid.
 
 ## Accounts
+Gridflow is secured by user accounts. This accounts have permission levels that determine what the user can do in the application. There are 3 permission levels (ordered from lowest permissions to highest):
+
+1. VIEWER - Can only interact with the grid and load files
+2. BUILDER - Can build/edit the grid and save files (and above permissions).
+3. GOD - Can create and delete user accounts (and above permissions).
+
+Accounts can be managed in File > Account Manager. Here, new accounts can be issued and existing accounts can be deleted. Users can switch accounts in File > Switch Account. A fail-safe is built into the credentials system to prevent lockout. On launch, if no GOD level accounts exist, a default one is created. The default GOD account credentials are:
+
+Username: lefty
+
+Password: powerball
+
+It is recommended that the user deletes the default account and makes their own GOD account after logging in.
