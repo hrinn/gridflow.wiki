@@ -1,3 +1,5 @@
+This page describes the application's behavior and provides instructions on how to use the app.
+
 ## Components
 Components are the building blocks of power grids. There are 3 different types of components: devices, sources, and wires. Currently 9 components are implemented:
 
@@ -48,3 +50,9 @@ Placing a wire across another wire creates a bridge by default. A bridge means t
 Devices can be put in tandem with other devices of the same type. While in tandem, only one of the devices can be in the closed state at the same time. When one device is closed, the other device is put in the locked state. To put two devices in tandem, select two devices of the same type, and then press the Link button in the properties window. Selecting either device in tandem and pressing Clear will unlink the two devices.
 
 ## Simulating Energy Flow
+Energy is simulated instantaneously and automatically as changes are made. Energized components have a yellow outline.
+
+Energy is calculated by treating the grid as a graph of components. In this graph, components are vertices are connections are edges. To calculate the energy state of the grid, a depth first search is performed. This depth first search begins from the grid's sources, and continues until every branch is explored. The depth first search ends when it encounters open devices, leaving the components on the other side of the device de-energized.
+
+![An energized grid.](https://drive.google.com/uc?id=14IZpke3HC82Go-bPkPMTbGodKfhM7kjU)
+In this image, the normally closed switches prevented the middle breaker from being energized, but energy was routed through the normally open right switch to continue providing power to the rest of the grid.
