@@ -7,6 +7,7 @@ This page describes the application's behavior and provides instructions on how 
 * [Building Grids](https://github.com/hrinn/gridflow/wiki/Behavior-Description-&-Usage#building-grids)
 * [Simulating Energy Flow](https://github.com/hrinn/gridflow/wiki/Behavior-Description-&-Usage#simulating-energy-flow)
 * [Accounts](https://github.com/hrinn/gridflow/wiki/Behavior-Description-&-Usage#accounts)
+* [Hotkeys](https://github.com/hrinn/gridflow/wiki/Behavior-Description-&-Usage#hotkeys)
 
 ## Components
 Components are the building blocks of power grids. There are 3 different types of components: devices, sources, and wires. Currently 9 components are implemented:
@@ -80,3 +81,15 @@ Username: lefty
 Password: powerball
 
 It is recommended that the user deletes the default account and makes their own GOD account after logging in.
+
+## Hotkeys
+This is a list of hotkeys and their functionality
+* **[ESC]** -> Pick interact tool
+* **[S]** -> Pick select tool
+* **[A]** -> Pick association tool
+* **[DEL]** -> Deleted selected components
+* **[R]**/**[MIDDLE MOUSE]** -> Rotate current component clockwise
+* **[CTRL+R]** -> Rotate current component counter-clockwise
+* **[E]** -> Toggle default state of current component
+* **[CTRL+Z]** -> Undo last action
+* **[CTRL+SHIFT+Z]** -> Redo last action
